@@ -19,3 +19,5 @@
 - 数据采集采用 `QASystemOnMedicalKG` 常见病子集 + 中文维基 MediaWiki API 双源方案，既满足爬虫与融合要求又避免反爬折腾 [[26-11-26-15-立项与调研留痕]]
 - 图数据库驱动明确采用官方 `neo4j` Python 包替代已废弃的 `py2neo`，前端可视化采用 `Streamlit + PyVis` [[26-11-26-15-立项与调研留痕]]
 - 仓库已建于 `https://github.com/wonder-dream/social-network` 并完成 `main` 分支首次推送与 `docs/` 留痕体系搭建 [[26-11-26-15-立项与调研留痕]]
+- 医疗 GraphRAG 方向已建成 22 篇本地文献库（PDF 存于 `docs/research/26-12-10-医疗GraphRAG参考文献/`），其中 15 篇为核心引用，并按“综述框架—医疗方法—通用 GraphRAG—幻觉评测”形成对比表初稿 [[26-12-10-15-医疗GraphRAG文献池与参考文献下载]]
+- 已完成《知识图谱增强大模型（GraphRAG）在医疗问答中的研究进展》30% 调研报告 Word 排版初稿（9 页，正文约 4200 汉字，15 篇核心引用，含 8 方法对比表），存于 `docs/research/26-12-10-医疗GraphRAG综述报告.docx` [[26-12-10-16-医疗GraphRAG综述报告初稿]]

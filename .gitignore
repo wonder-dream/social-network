@@ -16,3 +16,7 @@ env/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local reference PDFs (read-only copies; keep out of the public repo)
+docs/references/*.pdf
+docs/research/**/*.pdf
