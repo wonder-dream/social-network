@@ -20,3 +20,6 @@ Thumbs.db
 # Local reference PDFs (read-only copies; keep out of the public repo)
 docs/references/*.pdf
 docs/research/**/*.pdf
+
+# Local extraction cache
+data/processed/wiki_cache/
