@@ -1,0 +1,73 @@
+﻿id,label,name,name_zh,aliases,sources,manufacturer_name,engine_type,thrust_kn
+engine:leap_1a,Engine,LEAP-1A,LEAP-1A发动机,"[""CFM LEAP-1A"", ""LEAP-1A"", ""CFM国际LEAP-1A""]","[""zhwiki:廈門航空@rev:96141469"", ""zhwiki:空中客车A320neo系列@rev:96110853""]",CFM国际,,
+engine:leap_1a32,Engine,LEAP-1A32,LEAP-1A32发动机,"[""LEAP-1A32""]","[""zhwiki:廈門航空@rev:96141469""]",CFM国际,,
+engine:ge90,Engine,GE90,GE90,"[""通用电气GE90"", ""GE90"", ""General Electric GE90""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:通用電氣GEnx@rev:92344606"", ""zhwiki:通用電氣GE90@rev:91791829""]",通用电气,高涵道比涡扇发动机,
+engine:ge9x,Engine,GE9X,,"[""通用电气GE9X"", ""GE9X""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:通用電氣GE90@rev:91791829""]",通用电气,,597.4
+engine:cfm56_7b,Engine,CFM56-7B,CFM56-7B,"[""CFM56-7B""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",CFM国际,,
+engine:leap_1b,Engine,LEAP-1B,LEAP-1B,"[""LEAP-1B""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",CFM国际,涡扇发动机,
+engine:遄达,Engine,遄达,遄达,"[""Trent"", ""遄达""]","[""zhwiki:新加坡航空@rev:95752155""]",罗尔斯·罗伊斯,,
+engine:genx_1b,Engine,GEnx-1B,,"[""GEnx"", ""GEnx-1B""]","[""zhwiki:波音787@rev:94713778"", ""zhwiki:通用電氣GEnx@rev:92344606""]",通用电气,,
+engine:遄达1000,Engine,遄达1000,遄达1000,"[""特伦特1000"", ""Trent 1000"", ""遄达1000""]","[""zhwiki:波音787@rev:94713778"", ""zhwiki:通用電氣GEnx@rev:92344606""]",劳斯莱斯控股有限公司,,
+engine:遄达1000ten,Engine,遄达1000TEN,遄达1000TEN,"[""遄达1000TEN""]","[""zhwiki:波音787@rev:94713778""]",劳斯莱斯控股有限公司,,
+engine:ge90_115b,Engine,GE90-115B,,"[""GE90-115B""]","[""zhwiki:波音777@rev:96078490"", ""zhwiki:通用電氣GE90@rev:91791829""]",通用电气,,514
+engine:pw4000,Engine,PW4000,普惠PW4000,"[""普惠PW4000"", ""PW4000""]","[""zhwiki:波音777@rev:96078490"", ""zhwiki:通用電氣GE90@rev:91791829""]",普惠,,
+engine:遄达800,Engine,遄达800,遄达800,"[""罗尔斯罗伊斯遄达800"", ""Trent 800"", ""遄达800"", ""劳斯莱斯Trent 800""]","[""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:通用電氣GE90@rev:91791829""]",罗尔斯·罗伊斯,,
+engine:jt9d,Engine,JT9D,JT9D,"[""JT9D""]","[""zhwiki:波音747@rev:95945180""]",,,
+engine:cfm56,Engine,CFM56,CFM56,"[""CFM56""]","[""zhwiki:波音737@rev:96132796"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:CFM56@rev:93528272""]",,涡轮风扇,80-150
+engine:普惠jt8d_1,Engine,普惠JT8D-1,普惠JT8D-1,"[""JT8D-1"", ""普惠JT8D-1""]","[""zhwiki:波音737@rev:96132796""]",普惠,低涵道比,64
+engine:trent_xwb,Engine,Trent XWB,遄达XWB,"[""Trent XWB""]","[""zhwiki:空中客车A350@rev:96086030""]",劳斯莱斯,,
+engine:cf6_80c2,Engine,CF6-80C2,CF6-80C2,[],"[""zhwiki:空中客车A330@rev:96109817""]",通用电气,,
+engine:cf6_80e1,Engine,CF6-80E1,CF6-80E1,"[""CF6-80E1""]","[""zhwiki:空中客车A330@rev:96109817""]",通用电气,,300-320
+engine:遄达600,Engine,遄达600,遄达600,[],"[""zhwiki:空中客车A330@rev:96109817""]",罗尔斯·罗伊斯,,267
+engine:遄达700,Engine,遄达700,遄达700,"[""遄达700""]","[""zhwiki:空中客车A330@rev:96109817""]",罗尔斯·罗伊斯,,311
+engine:pw4168,Engine,PW4168,PW4168,"[""PW4168""]","[""zhwiki:空中客车A330@rev:96109817""]",普惠,,311
+engine:遄达900,Engine,遄达900,遄达900,"[""Trent 900"", ""遄达900""]","[""zhwiki:空中客车A380@rev:95483297""]",罗尔斯·罗伊斯,,
+engine:gp7200,Engine,GP7200,GP7200,"[""GP7200""]","[""zhwiki:空中客车A380@rev:95483297""]",发动机联盟,涡轮风扇,
+engine:pw4090,Engine,PW4090,PW4090,[],"[""zhwiki:空中客车A380@rev:95483297""]",,,
+engine:iae_v2500,Engine,IAE V2500,IAE V2500,"[""V2500"", ""IAE V2500""]","[""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:pw6000,Engine,PW6000,PW6000,"[""PW6000""]","[""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:cfm56_5b,Engine,CFM56-5B,CFM56-5B,"[""CFM56-5B""]","[""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",,,
+engine:v2500_a5,Engine,V2500-A5,V2500-A5,[],"[""zhwiki:空中客车A320系列@rev:96122731""]",,,
+engine:pw1000g,Engine,PW1000G,普惠PW1000G,"[""PW1000G"", ""普惠PW1000G"", ""Pratt & Whitney PW1000G"", ""GTF"", ""PurePower"", ""洁净动力"", ""普惠PW1000G发动机""]","[""zhwiki:空中客车A320neo系列@rev:96110853"", ""zhwiki:中國商飛C919@rev:96112274"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",普惠,齿轮传动涡轮扇发动机,
+engine:leap_1c,Engine,LEAP-1C,LEAP-1C,"[""LEAP-1C""]","[""zhwiki:中國商飛C919@rev:96112274"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",CFM国际,涡扇发动机,
+engine:leap_1c28,Engine,LEAP-1C28,,"[""LEAP-1C28""]","[""zhwiki:中國商飛C919@rev:96112274""]",,,
+engine:leap_1c30,Engine,LEAP-1C30,,"[""LEAP-1C30""]","[""zhwiki:中國商飛C919@rev:96112274""]",,,
+engine:cj_1000a,Engine,CJ-1000A,长江,"[""长江""]","[""zhwiki:中國商飛C919@rev:96112274""]",,,
+engine:cf34_10a,Engine,CF34-10A,,"[""CF34-10A""]","[""zhwiki:中國商飛C909@rev:95565847""]",通用电气航空,涡扇,
+engine:cf34_3a1,Engine,CF34-3A1,通用电气CF34-3A1,"[""CF34-3A1""]","[""zhwiki:龐巴迪CRJ@rev:93149338""]",通用电气,高函道比涡扇发动机,
+engine:cf34_3b1,Engine,CF34-3B1,通用电气CF34-3B1,"[""CF34-3B1""]","[""zhwiki:龐巴迪CRJ@rev:93149338""]",通用电气,,
+engine:cf34_8系列,Engine,CF34-8系列,通用电气CF34-8系列,"[""CF34-8系列""]","[""zhwiki:龐巴迪CRJ@rev:93149338""]",通用电气,,
+engine:cf34,Engine,CF34,CF34系列,"[""CF34""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",通用电气公司,涡轮扇发动机,62.28-82.29
+engine:cf34_8e,Engine,CF34-8E,CF34-8E,"[""CF34-8E""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,
+engine:cf34_10e,Engine,CF34-10E,CF34-10E,"[""CF34-10E""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",通用电气公司,涡扇发动机,
+engine:genx,Engine,GEnx,通用电气GEnx发动机,"[""General Electric Next-generation"", ""GEnx""]","[""zhwiki:通用電氣GEnx@rev:92344606""]",通用电气,涡轮风扇发动机,240-330
+engine:genx_2b,Engine,GEnx-2B,,"[""GEnx-2B""]","[""zhwiki:通用電氣GEnx@rev:92344606""]",,,
+engine:genx_2b67,Engine,GEnx-2B67,,"[""GEnx-2B67""]","[""zhwiki:通用電氣GEnx@rev:92344606""]",,,
+engine:cf6,Engine,CF6,通用电气CF6发动机,[],"[""zhwiki:通用電氣GEnx@rev:92344606""]",通用电气,,
+engine:ge90_94b,Engine,GE90-94B,,"[""GE90-94B""]","[""zhwiki:通用電氣GEnx@rev:92344606"", ""zhwiki:通用電氣GE90@rev:91791829""]",,,417
+engine:pw_exx,Engine,PW-EXX,,[],"[""zhwiki:通用電氣GEnx@rev:92344606""]",普惠,,
+engine:eagle,Engine,Eagle,鹰式,"[""鹰式(Eagle)""]","[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,,
+engine:merlin,Engine,Merlin,隼式,"[""隼(Merlin)式航空发动机"", ""隼式航空发动机"", ""Merlin""]","[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,V12,
+engine:r发动机,Engine,R发动机,R发动机,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,,
+engine:avon,Engine,Avon,罗尔斯·罗伊斯 Avon,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮喷气发动机,
+engine:viper,Engine,Viper,罗尔斯·罗伊斯 Viper,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮喷气发动机,
+engine:奥林帕斯593,Engine,奥林帕斯593,奥林帕斯593,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮喷气发动机,
+engine:ae_3007,Engine,AE 3007,罗尔斯·罗伊斯 AE 3007,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,中小型涡轮风扇发动机,
+engine:ej200,Engine,EJ200,,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,军用涡轮风扇发动机,
+engine:gem,Engine,Gem,罗尔斯·罗伊斯 Gem,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮轴发动机,
+engine:tp400_d6,Engine,TP400-D6,,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮螺旋桨发动机,
+engine:ae_2100,Engine,AE 2100,罗尔斯·罗伊斯AE 2100,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",,涡轮螺旋桨发动机,
+engine:ge90_76b,Engine,GE90-76B,,[],"[""zhwiki:通用電氣GE90@rev:91791829""]",,,338.1
+engine:ge90_77b,Engine,GE90-77B,,"[""GE90-77B""]","[""zhwiki:通用電氣GE90@rev:91791829""]",,,342.5
+engine:ge90_85b,Engine,GE90-85B,,[],"[""zhwiki:通用電氣GE90@rev:91791829""]",,,378.1
+engine:ge90_90b,Engine,GE90-90B,,[],"[""zhwiki:通用電氣GE90@rev:91791829""]",,,400.3
+engine:ge90_92b,Engine,GE90-92B,,[],"[""zhwiki:通用電氣GE90@rev:91791829""]",,,409.2
+engine:ge90_110b1,Engine,GE90-110B1,,"[""GE90-110B1""]","[""zhwiki:通用電氣GE90@rev:91791829""]",,,489.3
+engine:ge90_110b1l,Engine,GE90-110B1L,,"[""GE90-110B1L""]","[""zhwiki:通用電氣GE90@rev:91791829""]",,,489.3
+engine:cfm_international_leap,Engine,CFM International LEAP,CFM国际LEAP,"[""LEAP"", ""LEAP-X"", ""CFM International LEAP""]","[""zhwiki:CFM國際 LEAP@rev:93438018""]",CFM国际,双转子轴流式高涵道比涡扇发动机,
+engine:pw1500g,Engine,PW1500G,,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:pw1524g,Engine,PW1524G,,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:pw1100g,Engine,PW1100G,,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:pw1200g,Engine,PW1200G,,"[""PW1200G""]","[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,
+engine:pw8000,Engine,PW8000,,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,齿轮传动风扇发动机,
+engine:pw308,Engine,PW308,,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,

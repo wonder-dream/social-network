@@ -1,0 +1,279 @@
+{
+  "nodes_by_label": {
+    "Airport": 118,
+    "City": 106,
+    "Airline": 161,
+    "Alliance": 3,
+    "Aircraft": 229,
+    "Manufacturer": 35,
+    "Engine": 72,
+    "Route": 2631
+  },
+  "rels_by_type": {
+    "OPERATES": 2631,
+    "DEPARTS_FROM": 2631,
+    "ARRIVES_AT": 2631,
+    "USES_AIRCRAFT": 4469,
+    "LOCATED_IN": 81,
+    "MEMBER_OF": 48,
+    "HUB_AT": 33,
+    "MANUFACTURED_BY": 122,
+    "POWERED_BY": 109
+  },
+  "total_nodes": 3355,
+  "total_rels": 12755,
+  "constraints": [
+    {
+      "id": 12,
+      "name": "aircraft_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Aircraft"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "aircraft_id",
+      "propertyType": null
+    },
+    {
+      "id": 8,
+      "name": "airline_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Airline"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "airline_id",
+      "propertyType": null
+    },
+    {
+      "id": 4,
+      "name": "airport_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Airport"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "airport_id",
+      "propertyType": null
+    },
+    {
+      "id": 10,
+      "name": "alliance_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Alliance"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "alliance_id",
+      "propertyType": null
+    },
+    {
+      "id": 6,
+      "name": "city_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "City"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "city_id",
+      "propertyType": null
+    },
+    {
+      "id": 16,
+      "name": "engine_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Engine"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "engine_id",
+      "propertyType": null
+    },
+    {
+      "id": 14,
+      "name": "manufacturer_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Manufacturer"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "manufacturer_id",
+      "propertyType": null
+    },
+    {
+      "id": 18,
+      "name": "route_id",
+      "type": "UNIQUENESS",
+      "entityType": "NODE",
+      "labelsOrTypes": [
+        "Route"
+      ],
+      "properties": [
+        "id"
+      ],
+      "ownedIndex": "route_id",
+      "propertyType": null
+    }
+  ],
+  "samples": {
+    "top_hub_airports": [
+      {
+        "id": "airport:PEK",
+        "name": "Beijing Capital International Airport",
+        "route_degree": 246
+      },
+      {
+        "id": "airport:ICN",
+        "name": "Incheon International Airport",
+        "route_degree": 221
+      },
+      {
+        "id": "airport:PVG",
+        "name": "Shanghai Pudong International Airport",
+        "route_degree": 218
+      },
+      {
+        "id": "airport:HKG",
+        "name": "Hong Kong International Airport",
+        "route_degree": 182
+      },
+      {
+        "id": "airport:NRT",
+        "name": "Narita International Airport",
+        "route_degree": 178
+      },
+      {
+        "id": "airport:CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "route_degree": 174
+      },
+      {
+        "id": "airport:CTU",
+        "name": "Chengdu Shuangliu International Airport",
+        "route_degree": 156
+      },
+      {
+        "id": "airport:XIY",
+        "name": "Xi'an Xianyang International Airport",
+        "route_degree": 146
+      },
+      {
+        "id": "airport:LHR",
+        "name": "London Heathrow Airport",
+        "route_degree": 136
+      },
+      {
+        "id": "airport:BKK",
+        "name": "Suvarnabhumi Airport",
+        "route_degree": 134
+      }
+    ],
+    "alliance_member_counts": [
+      {
+        "id": "alliance:skyteam",
+        "name": "SkyTeam",
+        "members": 19
+      },
+      {
+        "id": "alliance:oneworld",
+        "name": "Oneworld",
+        "members": 16
+      },
+      {
+        "id": "alliance:star_alliance",
+        "name": "Star Alliance",
+        "members": 13
+      }
+    ],
+    "aircraft_body_types": [
+      {
+        "body_type": "unknown",
+        "aircraft": 123
+      },
+      {
+        "body_type": "wide",
+        "aircraft": 50
+      },
+      {
+        "body_type": "narrow",
+        "aircraft": 28
+      },
+      {
+        "body_type": "regional",
+        "aircraft": 28
+      }
+    ]
+  },
+  "before_second": {
+    "nodes_by_label": {
+      "Airport": 118,
+      "City": 106,
+      "Airline": 161,
+      "Alliance": 3,
+      "Aircraft": 229,
+      "Manufacturer": 35,
+      "Engine": 72,
+      "Route": 2631
+    },
+    "rels_by_type": {
+      "OPERATES": 2631,
+      "DEPARTS_FROM": 2631,
+      "ARRIVES_AT": 2631,
+      "USES_AIRCRAFT": 4469,
+      "LOCATED_IN": 81,
+      "MEMBER_OF": 48,
+      "HUB_AT": 33,
+      "MANUFACTURED_BY": 122,
+      "POWERED_BY": 109
+    },
+    "total_nodes": 3355,
+    "total_rels": 12755
+  },
+  "after_second": {
+    "nodes_by_label": {
+      "Airport": 118,
+      "City": 106,
+      "Airline": 161,
+      "Alliance": 3,
+      "Aircraft": 229,
+      "Manufacturer": 35,
+      "Engine": 72,
+      "Route": 2631
+    },
+    "rels_by_type": {
+      "OPERATES": 2631,
+      "DEPARTS_FROM": 2631,
+      "ARRIVES_AT": 2631,
+      "USES_AIRCRAFT": 4469,
+      "LOCATED_IN": 81,
+      "MEMBER_OF": 48,
+      "HUB_AT": 33,
+      "MANUFACTURED_BY": 122,
+      "POWERED_BY": 109
+    },
+    "total_nodes": 3355,
+    "total_rels": 12755
+  },
+  "idempotent": true
+}

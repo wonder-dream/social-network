@@ -1,0 +1,119 @@
+﻿id,label,name,name_zh,aliases,sources,iata,icao,city,country,latitude,longitude,is_major_hub
+airport:AKL,Airport,Auckland International Airport,奥克兰国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",AKL,NZAA,Auckland,New Zealand,-37.008098602299995,174.792007446,True
+airport:AMS,Airport,Amsterdam Airport Schiphol,阿姆斯特丹史基浦机场,"[""阿姆斯特丹斯希普霍尔机场"", ""阿姆斯特丹史基浦机场"", ""斯希普霍尔机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:法兰克福机场@rev:96122397""]",AMS,EHAM,Amsterdam,Netherlands,52.308601,4.76389,True
+airport:ATL,Airport,Hartsfield Jackson Atlanta International Airport,亚特兰大哈茨菲尔德-杰克逊国际机场,"[""亚特兰大国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:北京首都国际机场@rev:96122510""]",ATL,KATL,Atlanta,United States,33.6367,-84.428101,True
+airport:BKK,Airport,Suvarnabhumi Airport,曼谷素万那普机场,[],"[""openflights:airports.dat@2e38b7b6""]",BKK,VTBS,Bangkok,Thailand,13.681099891662598,100.74700164794922,True
+airport:CAN,Airport,Guangzhou Baiyun International Airport,广州白云国际机场,"[""广州白云国际机场"", ""广州白云机场"", ""广州机场"", ""白云机场"", ""新白云""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:上海浦东国际机场@rev:96122515"", ""zhwiki:广州白云国际机场@rev:96122518""]",CAN,ZGGG,Guangzhou,China,23.39240074157715,113.29900360107422,True
+airport:CDG,Airport,Charles de Gaulle International Airport,巴黎戴高乐机场,"[""巴黎戴高乐机场"", ""巴黎夏尔·戴高乐机场"", ""夏尔·戴高乐机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:法兰克福机场@rev:96122397""]",CDG,LFPG,Paris,France,49.012798,2.55,True
+airport:CKG,Airport,Chongqing Jiangbei International Airport,重庆江北国际机场,"[""重庆江北国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:龐巴迪CRJ@rev:93149338""]",CKG,ZUCK,Chongqing,China,29.719200134277344,106.64199829101562,True
+airport:CSX,Airport,Changsha Huanghua International Airport,长沙黄花国际机场,"[""长沙黄花国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:海南航空@rev:96179648""]",CSX,ZGHA,Changcha,China,28.189199447599997,113.220001221,True
+airport:CTU,Airport,Chengdu Shuangliu International Airport,成都双流国际机场,"[""成都双流国际机场"", ""双流机场"", ""成都双流机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:四川航空@rev:95186488""]",CTU,ZUUU,Chengdu,China,30.578500747680664,103.9469985961914,True
+airport:DEL,Airport,Indira Gandhi International Airport,英迪拉·甘地国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",DEL,VIDP,Delhi,India,28.5665,77.103104,True
+airport:DFW,Airport,Dallas Fort Worth International Airport,达拉斯沃思堡国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",DFW,KDFW,Dallas-Fort Worth,United States,32.896801,-97.038002,True
+airport:DOH,Airport,Hamad International Airport,多哈国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",DOH,OTHH,Doha,Qatar,25.273056,51.608056,True
+airport:DXB,Airport,Dubai International Airport,迪拜国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",DXB,OMDB,Dubai,United Arab Emirates,25.2527999878,55.3643989563,True
+airport:FCO,Airport,Leonardo da Vinci–Fiumicino Airport,罗马菲乌米奇诺机场,"[""罗马菲乌米奇诺机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:海南航空@rev:96179648""]",FCO,LIRF,Rome,Italy,41.8002778,12.2388889,True
+airport:FRA,Airport,Frankfurt am Main Airport,法兰克福机场,"[""法兰克福机场"", ""莱茵-美因机场"", ""Flughafen Frankfurt am Main"", ""Rhein-Main-Flughafen""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:法兰克福机场@rev:96122397""]",FRA,EDDF,Frankfurt,Germany,50.033333,8.570556,True
+airport:HEL,Airport,Helsinki Vantaa Airport,赫尔辛基万塔机场,[],"[""openflights:airports.dat@2e38b7b6""]",HEL,EFHK,Helsinki,Finland,60.317199707031,24.963300704956,True
+airport:HGH,Airport,Hangzhou Xiaoshan International Airport,杭州萧山国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",HGH,ZSHC,Hangzhou,China,30.22949981689453,120.43399810791016,True
+airport:HKG,Airport,Hong Kong International Airport,香港国际机场,"[""香港国际机场"", ""赤𫚭角机场"", ""HKIA"", ""Hong Kong International Airport""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:國泰航空@rev:96175847"", ""zhwiki:香港國際機場@rev:96162353""]",HKG,VHHH,Hong Kong,Hong Kong,22.308901,113.915001,True
+airport:HND,Airport,Tokyo Haneda International Airport,东京羽田机场,[],"[""openflights:airports.dat@2e38b7b6""]",HND,RJTT,Tokyo,Japan,35.552299,139.779999,True
+airport:IAD,Airport,Washington Dulles International Airport,华盛顿杜勒斯国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",IAD,KIAD,Washington,United States,38.94449997,-77.45580292,True
+airport:ICN,Airport,Incheon International Airport,仁川国际机场,"[""首尔仁川国际机场"", ""仁川国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:寰宇一家@rev:95939172""]",ICN,RKSI,Seoul,South Korea,37.46910095214844,126.45099639892578,True
+airport:IST,Airport,Istanbul Airport,伊斯坦布尔机场,[],"[""openflights:airports.dat@2e38b7b6""]",IST,LTFM,Istanbul,Turkey,41.275278,28.751944,True
+airport:JFK,Airport,John F Kennedy International Airport,纽约肯尼迪国际机场,"[""肯尼迪国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172""]",JFK,KJFK,New York,United States,40.63980103,-73.77890015,True
+airport:KIX,Airport,Kansai International Airport,关西国际机场,"[""关西国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:全日本空輸@rev:94963570""]",KIX,RJBB,Osaka,Japan,34.42729949951172,135.24400329589844,True
+airport:KMG,Airport,Kunming Changshui International Airport,昆明长水国际机场,"[""昆明机场"", ""昆明长水国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:中国东方航空@rev:96173501""]",KMG,ZPPP,Kunming,China,25.1019444,102.9291667,True
+airport:KUL,Airport,Kuala Lumpur International Airport,吉隆坡国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",KUL,WMKK,Kuala Lumpur,Malaysia,2.745579957962,101.70999908447,True
+airport:LAX,Airport,Los Angeles International Airport,洛杉矶国际机场,"[""洛杉矶国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559""]",LAX,KLAX,Los Angeles,United States,33.94250107,-118.4079971,True
+airport:LHR,Airport,London Heathrow Airport,伦敦希思罗机场,"[""伦敦希思罗机场"", ""希思罗机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:法兰克福机场@rev:96122397""]",LHR,EGLL,London,United Kingdom,51.4706,-0.461941,True
+airport:MAD,Airport,Adolfo Suárez Madrid–Barajas Airport,马德里巴拉哈斯机场,[],"[""openflights:airports.dat@2e38b7b6""]",MAD,LEMD,Madrid,Spain,40.471926,-3.56264,True
+airport:MEL,Airport,Melbourne International Airport,墨尔本机场,[],"[""openflights:airports.dat@2e38b7b6""]",MEL,YMML,Melbourne,Australia,-37.673302,144.843002,True
+airport:MUC,Airport,Munich Airport,慕尼黑机场,[],"[""openflights:airports.dat@2e38b7b6""]",MUC,EDDM,Munich,Germany,48.353802,11.7861,True
+airport:NKG,Airport,Nanjing Lukou Airport,南京禄口国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",NKG,ZSNJ,Nanjing,China,31.742000579833984,118.86199951171875,True
+airport:NRT,Airport,Narita International Airport,东京成田国际机场,"[""成田国际机场"", ""东京成田机场"", ""成田机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:全日本空輸@rev:94963570""]",NRT,RJAA,Tokyo,Japan,35.7647018433,140.386001587,True
+airport:ORD,Airport,Chicago O'Hare International Airport,芝加哥奥黑尔国际机场,"[""Chicago O'Hare International Airport"", ""芝加哥奥黑尔国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:聯合航空@rev:96033628""]",ORD,KORD,Chicago,United States,41.9786,-87.9048,True
+airport:PEK,Airport,Beijing Capital International Airport,北京首都国际机场,"[""北京首都国际机场"", ""北京首都机场"", ""首都机场"", ""首都国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:北京首都国际机场@rev:96122510"", ""zhwiki:上海浦东国际机场@rev:96122515""]",PEK,ZBAA,Beijing,China,40.080101013183594,116.58499908447266,True
+airport:PVG,Airport,Shanghai Pudong International Airport,上海浦东国际机场,"[""上海浦东国际机场"", ""上海浦东"", ""浦东国际机场"", ""浦东机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:北京首都国际机场@rev:96122510"", ""zhwiki:上海浦东国际机场@rev:96122515"", ""zhwiki:广州白云国际机场@rev:96122518""]",PVG,ZSPD,Shanghai,China,31.143400192260742,121.80500030517578,True
+airport:SEA,Airport,Seattle Tacoma International Airport,西雅图塔科马国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",SEA,KSEA,Seattle,United States,47.449001,-122.308998,True
+airport:SFO,Airport,San Francisco International Airport,旧金山国际机场,"[""旧金山国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559""]",SFO,KSFO,San Francisco,United States,37.61899948120117,-122.375,True
+airport:SHA,Airport,Shanghai Hongqiao International Airport,上海虹桥国际机场,"[""上海虹桥国际机场"", ""上海虹桥"", ""虹桥国际机场"", ""虹桥机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:上海浦东国际机场@rev:96122515""]",SHA,ZSSS,Shanghai,China,31.197900772094727,121.33599853515625,True
+airport:SIN,Airport,Singapore Changi Airport,新加坡樟宜机场,"[""樟宜机场"", ""新加坡樟宜机场"", ""Singapore Changi Airport""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:新加坡樟宜机场@rev:96151328""]",SIN,WSSS,Singapore,Singapore,1.35019,103.994003,True
+airport:SVO,Airport,Sheremetyevo International Airport,莫斯科谢列梅捷沃国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",SVO,UUEE,Moscow,Russia,55.972599,37.4146,True
+airport:SYD,Airport,Sydney Kingsford Smith International Airport,悉尼金斯福德·史密斯机场,"[""悉尼机场"", ""澳大利亚悉尼机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:空中客车A380@rev:95483297""]",SYD,YSSY,Sydney,Australia,-33.94609832763672,151.177001953125,True
+airport:SZX,Airport,Shenzhen Bao'an International Airport,深圳宝安国际机场,"[""深圳宝安国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:深圳航空@rev:95734236""]",SZX,ZGSZ,Shenzhen,China,22.639299392700195,113.81099700927734,True
+airport:TAO,Airport,Liuting Airport,青岛流亭国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",TAO,ZSQD,Qingdao,China,36.2661018372,120.374000549,True
+airport:TPE,Airport,Taiwan Taoyuan International Airport,台湾桃园国际机场,"[""台湾桃园国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521""]",TPE,RCTP,Taipei,Taiwan,25.0777,121.233002,True
+airport:URC,Airport,Ürümqi Diwopu International Airport,乌鲁木齐地窝堡国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",URC,ZWWW,Urumqi,China,43.907100677490234,87.47419738769531,True
+airport:VIE,Airport,Vienna International Airport,维也纳国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",VIE,LOWW,Vienna,Austria,48.110298156738,16.569700241089,True
+airport:WUH,Airport,Wuhan Tianhe International Airport,武汉天河国际机场,[],"[""openflights:airports.dat@2e38b7b6""]",WUH,ZHHH,Wuhan,China,30.7838,114.208,True
+airport:XIY,Airport,Xi'an Xianyang International Airport,西安咸阳国际机场,"[""西安机场"", ""西安咸阳国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:中国东方航空@rev:96173501""]",XIY,ZLXY,Xi'an,China,34.447102,108.751999,True
+airport:XMN,Airport,Xiamen Gaoqi International Airport,厦门高崎国际机场,"[""厦门高崎国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:廈門航空@rev:96141469""]",XMN,ZSAM,Xiamen,China,24.54400062561035,118.12799835205078,True
+airport:YVR,Airport,Vancouver International Airport,温哥华国际机场,"[""温哥华国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521""]",YVR,CYVR,Vancouver,Canada,49.193901062,-123.183998108,True
+airport:YYZ,Airport,Lester B. Pearson International Airport,多伦多皮尔逊国际机场,"[""多伦多皮尔逊国际机场""]","[""openflights:airports.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559""]",YYZ,CYYZ,Toronto,Canada,43.6772003174,-79.63059997559999,True
+airport:ZRH,Airport,Zürich Airport,苏黎世机场,[],"[""openflights:airports.dat@2e38b7b6""]",ZRH,LSZH,Zurich,Switzerland,47.464699,8.54917,True
+airport:墨西哥城国际机场,Airport,墨西哥城国际机场,墨西哥城国际机场,"[""墨西哥城国际机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:开罗国际机场,Airport,开罗国际机场,开罗国际机场,"[""开罗国际机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:迈阿密国际机场,Airport,迈阿密国际机场,迈阿密国际机场,"[""迈阿密国际机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:华沙弗里德里克_肖邦机场,Airport,华沙弗里德里克·肖邦机场,华沙弗里德里克·肖邦机场,"[""华沙弗里德里克·肖邦机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:GIG,Airport,里约热内卢-加利昂国际机场,里约热内卢-加利昂国际机场,"[""里约热内卢/加利昂－安东尼奥·卡洛斯·若比姆国际机场"", ""里约热内卢-加利昂国际机场""]","[""zhwiki:星空聯盟@rev:96130559""]",GIG,,,,,,False
+airport:汉堡机场,Airport,汉堡机场,汉堡机场,"[""汉堡机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:底特律都会韦恩县机场,Airport,底特律都会韦恩县机场,底特律都会韦恩县机场,"[""底特律都会韦恩县机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:慕尼黑弗朗茨_约瑟夫_施特劳斯机场,Airport,慕尼黑弗朗茨·约瑟夫·施特劳斯机场,慕尼黑弗朗茨·约瑟夫·施特劳斯机场,"[""慕尼黑弗朗茨·约瑟夫·施特劳斯机场""]","[""zhwiki:星空聯盟@rev:96130559""]",,,,,,,False
+airport:桃园机场,Airport,桃园机场,桃园机场,"[""桃园机场""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:海南航空@rev:96179648""]",,,,,,,False
+airport:EZE,Airport,布宜诺斯艾利斯埃塞萨国际机场,布宜诺斯艾利斯埃塞萨国际机场,"[""布宜诺斯艾利斯埃塞萨国际机场""]","[""zhwiki:星空聯盟@rev:96130559""]",EZE,,,,,,False
+airport:PKX,Airport,北京大兴国际机场,北京大兴国际机场,"[""北京大兴国际机场""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:中国东方航空@rev:96173501""]",PKX,,,,,,False
+airport:SCL,Airport,圣地亚哥阿图罗·梅里诺·贝尼特斯国际机场,圣地亚哥阿图罗·梅里诺·贝尼特斯国际机场,[],"[""zhwiki:天合聯盟@rev:96124521""]",SCL,,,,,,False
+airport:GRU,Airport,圣保罗/瓜鲁柳斯国际机场,圣保罗/瓜鲁柳斯国际机场,[],"[""zhwiki:天合聯盟@rev:96124521""]",GRU,,,,,,False
+airport:伦敦希斯路机场,Airport,伦敦希斯路机场,伦敦希斯路机场,"[""伦敦希斯路机场""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,,,,False
+airport:马德里机场,Airport,马德里机场,马德里机场,"[""马德里机场""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,,,,False
+airport:多莫杰多沃机场,Airport,多莫杰多沃机场,多莫杰多沃机场,"[""多莫杰多沃机场""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,,,,False
+airport:戴高乐机场,Airport,戴高乐机场,戴高乐机场,"[""戴高乐机场""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,,,,False
+airport:郑州新郑国际机场,Airport,郑州新郑国际机场,郑州新郑国际机场,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,,,,False
+airport:海口美兰国际机场,Airport,海口美兰国际机场,海口美兰国际机场,[],"[""zhwiki:海南航空@rev:96179648""]",,,,,,,False
+airport:济南遥墙国际机场,Airport,济南遥墙国际机场,济南遥墙国际机场,[],"[""zhwiki:海南航空@rev:96179648""]",,,,,,,False
+airport:九江庐山机场,Airport,九江庐山机场,九江庐山机场,[],"[""zhwiki:海南航空@rev:96179648""]",,,,,,,False
+airport:南昌昌北国际机场,Airport,南昌昌北国际机场,南昌昌北国际机场,[],"[""zhwiki:海南航空@rev:96179648""]",,,,,,,False
+airport:爱丽斯泉机场,Airport,爱丽斯泉机场,爱丽斯泉机场,[],"[""zhwiki:國泰航空@rev:96175847""]",,,,,,,False
+airport:东京羽田,Airport,东京羽田,东京羽田,"[""东京羽田"", ""羽田机场""]","[""zhwiki:國泰航空@rev:96175847"", ""zhwiki:全日本空輸@rev:94963570""]",,,,,,,False
+airport:台北桃园,Airport,台北桃园,台北桃园,[],"[""zhwiki:國泰航空@rev:96175847""]",,,,,,,False
+airport:大阪关西,Airport,大阪关西,大阪关西,[],"[""zhwiki:國泰航空@rev:96175847""]",,,,,,,False
+airport:首尔仁川,Airport,首尔仁川,首尔仁川,[],"[""zhwiki:國泰航空@rev:96175847""]",,,,,,,False
+airport:北京大兴,Airport,北京大兴,北京大兴,[],"[""zhwiki:廈門航空@rev:96141469""]",,,,,,,False
+airport:成都天府国际机场,Airport,成都天府国际机场,成都天府国际机场,"[""天府机场"", ""成都天府国际机场""]","[""zhwiki:四川航空@rev:95186488""]",,,,,,,False
+airport:甘孜康定机场,Airport,甘孜康定机场,甘孜康定机场,[],"[""zhwiki:四川航空@rev:95186488""]",,,,,,,False
+airport:稻城亚丁机场,Airport,稻城亚丁机场,稻城亚丁机场,[],"[""zhwiki:四川航空@rev:95186488""]",,,,,,,False
+airport:白云机场,Airport,白云机场,白云机场,[],"[""zhwiki:四川航空@rev:95186488""]",,,,,,,False
+airport:滕珀尔霍夫机场,Airport,滕珀尔霍夫机场,滕珀尔霍夫机场,"[""柏林滕珀尔霍夫机场"", ""滕珀尔霍夫机场""]","[""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:法兰克福机场@rev:96122397""]",,,,,,,False
+airport:伊丹机场,Airport,伊丹机场,伊丹机场,"[""大阪伊丹机场"", ""伊丹机场""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,,,,False
+airport:杜勒斯国际机场,Airport,杜勒斯国际机场,杜勒斯国际机场,"[""杜勒斯国际机场""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,,,,False
+airport:中部国际机场,Airport,中部国际机场,中部国际机场,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,,,,False
+airport:福冈机场,Airport,福冈机场,福冈机场,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,,,,False
+airport:西雅图波音机场,Airport,西雅图波音机场,西雅图波音机场,"[""西雅图波音机场""]","[""zhwiki:波音777@rev:96078490""]",,,,,,,False
+airport:图卢兹_布拉尼亚克机场,Airport,图卢兹-布拉尼亚克机场,图卢兹-布拉尼亚克机场,"[""图卢兹-布拉尼亚克机场""]","[""zhwiki:空中客车A330@rev:96109817""]",,,,法国,,,False
+airport:天津滨海国际机场,Airport,天津滨海国际机场,天津滨海国际机场,"[""天津滨海国际机场""]","[""zhwiki:空中客车A320系列@rev:96122731""]",,,,,,,False
+airport:北京首都,Airport,北京首都,北京首都,[],"[""zhwiki:中國商飛C919@rev:96112274""]",,,,,,,False
+airport:上海大场机场,Airport,上海大场机场,上海大场机场,"[""上海大场机场""]","[""zhwiki:中國商飛C909@rev:95565847""]",,,,,,,False
+airport:上海虹桥机场,Airport,上海虹桥机场,上海虹桥机场,"[""上海虹桥机场""]","[""zhwiki:中國商飛C909@rev:95565847""]",,,,,,,False
+airport:包头机场,Airport,包头机场,包头机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:通辽机场,Airport,通辽机场,通辽机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:阿克苏机场,Airport,阿克苏机场,阿克苏机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:奥斯陆加勒穆恩机场,Airport,奥斯陆加勒穆恩机场,奥斯陆加勒穆恩机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,挪威,,,False
+airport:特罗姆瑟机场,Airport,特罗姆瑟机场,特罗姆瑟机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:加德满都国际机场,Airport,加德满都国际机场,加德满都国际机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:博卡拉国际机场,Airport,博卡拉国际机场,博卡拉国际机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:朗奴_列根华盛顿国家机场,Airport,朗奴·列根华盛顿国家机场,朗奴·列根华盛顿国家机场,"[""美国列根华盛顿国家机场""]","[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,美国,,,False
+airport:皮尔森机场,Airport,皮尔森机场,皮尔森机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,,,,False
+airport:拉瓜地亚机场,Airport,拉瓜地亚机场,拉瓜地亚机场,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,美国,,,False
+airport:马普托国际机场,Airport,马普托国际机场,马普托国际机场,"[""马普托国际机场""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,莫桑比克,,,False
+airport:二月四日国际机场,Airport,二月四日国际机场,二月四日国际机场,"[""二月四日国际机场""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,安哥拉,,,False
+airport:杜兰戈机场,Airport,杜兰戈机场,杜兰戈机场,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,,,,False
+airport:阿克套国际机场,Airport,阿克套国际机场,阿克套国际机场,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,哈萨克,,,False
+airport:大兴机场,Airport,大兴机场,大兴机场,[],"[""zhwiki:北京首都国际机场@rev:96122510""]",,,,,,,False
+airport:广州白云机场,Airport,广州白云机场,广州白云机场,[],"[""zhwiki:北京首都国际机场@rev:96122510""]",,,,,,,False
+airport:上海龙华,Airport,上海龙华,上海龙华,[],"[""zhwiki:北京首都国际机场@rev:96122510""]",,,,,,,False
+airport:昆明巫家坝,Airport,昆明巫家坝,昆明巫家坝,[],"[""zhwiki:北京首都国际机场@rev:96122510""]",,,,,,,False
+airport:重庆白市驿,Airport,重庆白市驿,重庆白市驿,[],"[""zhwiki:北京首都国际机场@rev:96122510""]",,,,,,,False
+airport:旧广州白云机场,Airport,旧广州白云机场,旧广州白云机场,"[""旧白云机场""]","[""zhwiki:广州白云国际机场@rev:96122518""]",,,,,,,False
+airport:启德机场,Airport,启德机场,启德机场,[],"[""zhwiki:香港國際機場@rev:96162353""]",,,,,,,False
+airport:盖特威克机场,Airport,盖特威克机场,盖特威克机场,"[""伦敦盖特威克机场"", ""盖特威克机场""]","[""zhwiki:法兰克福机场@rev:96122397""]",,,,,,,False

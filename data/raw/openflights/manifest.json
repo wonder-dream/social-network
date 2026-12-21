@@ -1,0 +1,25 @@
+{
+  "commit_sha": "2e38b7b630b1ad1341e36357ede6eb8b8247d544",
+  "ref": "2e38b7b630b1ad1341e36357ede6eb8b8247d544",
+  "downloaded_at_utc": "2026-12-21T07:21:55.982198+00:00",
+  "snapshot_date": "2014-06 (OpenFlights historical routes snapshot)",
+  "license": "ODbL / Public Domain (OpenFlights)",
+  "files": {
+    "airports.dat": {
+      "sha256": "9387cdb38df5bd664da823f8ccb69fdd9b33a1888f5b7cca09c34a3cd9ff59f9",
+      "line_count": 7698
+    },
+    "airlines.dat": {
+      "sha256": "39be1a432e8b04ebc12860c29281c974a9cb52169c82b2456a835d66ab1548a1",
+      "line_count": 6162
+    },
+    "routes.dat": {
+      "sha256": "bd373706238134f619c624c606dccc74c05c2582a977c489c81de501735f2390",
+      "line_count": 67663
+    },
+    "planes.dat": {
+      "sha256": "04ba419335a6ff1fd0e0383d0454ff5162b9e39fc76c0a02271b5fc57483d3ce",
+      "line_count": 246
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fetched_at_utc": "2026-12-21T07:22:25.679673+00:00",
+  "user_agent": "AviationKGCourseProject/0.1 (contact: aviation-kg-course@example.com)",
+  "license": "CC BY-SA 4.0",
+  "requested": 42,
+  "fetched": 42,
+  "skipped": 0,
+  "skipped_titles": [],
+  "by_category": {
+    "alliance": 3,
+    "airline": 12,
+    "aircraft": 13,
+    "engine": 8,
+    "airport": 6
+  },
+  "total_chars": 434961
+}

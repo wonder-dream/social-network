@@ -1,0 +1,142 @@
+{
+  "before": {
+    "total_nodes": 3913,
+    "total_rels": 12905,
+    "nodes_by_label": {
+      "Aircraft": 437,
+      "Airline": 310,
+      "Airport": 184,
+      "City": 114,
+      "Manufacturer": 120,
+      "Route": 2631,
+      "Alliance": 21,
+      "Engine": 96
+    },
+    "rels_by_type": {
+      "LOCATED_IN": 111,
+      "MANUFACTURED_BY": 216,
+      "OPERATES": 2631,
+      "DEPARTS_FROM": 2631,
+      "ARRIVES_AT": 2631,
+      "USES_AIRCRAFT": 4469,
+      "MEMBER_OF": 72,
+      "HUB_AT": 37,
+      "POWERED_BY": 107
+    },
+    "by_source": {
+      "openflights": {
+        "total_nodes": 2835,
+        "total_rels": 12462,
+        "nodes_by_label": {
+          "Aircraft": 64,
+          "Airline": 30,
+          "Airport": 53,
+          "City": 51,
+          "Manufacturer": 6,
+          "Route": 2631
+        },
+        "rels_by_type": {
+          "LOCATED_IN": 53,
+          "MANUFACTURED_BY": 47,
+          "OPERATES": 2631,
+          "DEPARTS_FROM": 2631,
+          "ARRIVES_AT": 2631,
+          "USES_AIRCRAFT": 4469
+        }
+      },
+      "wiki": {
+        "total_nodes": 1078,
+        "total_rels": 443,
+        "nodes_by_label": {
+          "Alliance": 21,
+          "Airline": 280,
+          "Aircraft": 373,
+          "Manufacturer": 114,
+          "Airport": 131,
+          "City": 63,
+          "Engine": 96
+        },
+        "rels_by_type": {
+          "MEMBER_OF": 72,
+          "MANUFACTURED_BY": 169,
+          "LOCATED_IN": 58,
+          "HUB_AT": 37,
+          "POWERED_BY": 107
+        }
+      }
+    }
+  },
+  "after": {
+    "total_nodes": 3355,
+    "total_rels": 12755,
+    "nodes_by_label": {
+      "Aircraft": 229,
+      "Airline": 161,
+      "Airport": 118,
+      "City": 106,
+      "Manufacturer": 35,
+      "Route": 2631,
+      "Alliance": 3,
+      "Engine": 72
+    },
+    "rels_by_type": {
+      "LOCATED_IN": 81,
+      "MANUFACTURED_BY": 122,
+      "OPERATES": 2631,
+      "DEPARTS_FROM": 2631,
+      "ARRIVES_AT": 2631,
+      "USES_AIRCRAFT": 4469,
+      "MEMBER_OF": 48,
+      "HUB_AT": 33,
+      "POWERED_BY": 109
+    },
+    "by_source": {
+      "openflights": {
+        "total_nodes": 2835,
+        "total_rels": 12462,
+        "nodes_by_label": {
+          "Aircraft": 64,
+          "Airline": 30,
+          "Airport": 53,
+          "City": 51,
+          "Manufacturer": 6,
+          "Route": 2631
+        },
+        "rels_by_type": {
+          "LOCATED_IN": 53,
+          "MANUFACTURED_BY": 47,
+          "OPERATES": 2631,
+          "DEPARTS_FROM": 2631,
+          "ARRIVES_AT": 2631,
+          "USES_AIRCRAFT": 4469
+        }
+      },
+      "wiki": {
+        "total_nodes": 637,
+        "total_rels": 315,
+        "nodes_by_label": {
+          "Aircraft": 200,
+          "Airline": 161,
+          "Airport": 95,
+          "City": 73,
+          "Manufacturer": 33,
+          "Alliance": 3,
+          "Engine": 72
+        },
+        "rels_by_type": {
+          "LOCATED_IN": 40,
+          "MANUFACTURED_BY": 100,
+          "MEMBER_OF": 48,
+          "HUB_AT": 33,
+          "POWERED_BY": 94
+        }
+      }
+    }
+  },
+  "merged_entity_pairs": 1444,
+  "deduplicated_edges": 155,
+  "propagated_edges": 19,
+  "candidate_pairs": 16503,
+  "sample_size": 50,
+  "scale_target_met": true
+}

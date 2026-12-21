@@ -1,0 +1,287 @@
+[
+  {
+    "article_title": "中國商飛C919",
+    "item": {
+      "head_name": "LEAP-1C",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "CFM国际",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "普惠PW1000G和CFM International LEAP-1C两种发动机方案"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GEnx",
+    "item": {
+      "head_name": "GEnx",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "通用电气",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "通用电气GEnx发动机（英语：General Electric Next-generation），是一种先进的双转子、高涵道比的涡轮风扇发动机"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GEnx",
+    "item": {
+      "head_name": "CF6",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "通用电气",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "通用电气的产品线定位中它是用来取代通用电气CF6发动机的下一代发动机"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GEnx",
+    "item": {
+      "head_name": "GE90",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "通用电气",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "GEnx使用了通用电气GE90发展的相关技术，包括以复合材料制造的大曲面第一级涡轮风扇"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GEnx",
+    "item": {
+      "head_name": "Trent 1000",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "罗尔斯·罗伊斯",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "罗尔斯·罗伊斯（Trent 1000）"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GEnx",
+    "item": {
+      "head_name": "PW-EXX",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "普惠",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "普惠（PW-EXX）等三家提供的方案"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "label": "Manufacturer",
+      "name": "国际航空发动机",
+      "name_zh": "国际航空发动机",
+      "evidence_quote": "罗尔斯·罗伊斯 AE 3007\n\n国际航空发动机V2500"
+    },
+    "reason": "Evidence is not a grounded 15–120 character quote"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "label": "Engine",
+      "name": "V2500",
+      "name_zh": "国际航空发动机V2500",
+      "engine_type": "中小型涡轮风扇发动机",
+      "evidence_quote": "中小型涡轮风扇发动机\n罗尔斯·罗伊斯 AE 3007\n\n国际航空发动机V2500"
+    },
+    "reason": "Evidence is not a grounded 15–120 character quote"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "Eagle",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "1914年，公司第一款航空发动机鹰式(Eagle)推出。在第一次世界大战中，约一半的盟军飞机使用的是罗尔斯·罗伊斯的航空发动机。"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "Merlin",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "至1920年代末，航空发动机成为罗尔斯·罗伊斯最主要的业务。亨利·罗伊斯最后的设计隼(Merlin)式航空发动机于1935年推出"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "Avon",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "涡轮喷气发动机\n罗尔斯·罗伊斯 Avon"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "Viper",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "罗尔斯·罗伊斯 Avon\n罗尔斯·罗伊斯 Viper"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "奥林帕斯593",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "罗尔斯·罗伊斯/斯奈克玛 奥林帕斯593"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "奥林帕斯593",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "斯奈克玛",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "罗尔斯·罗伊斯/斯奈克玛 奥林帕斯593"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "AE 3007",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "中小型涡轮风扇发动机\n罗尔斯·罗伊斯 AE 3007"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "V2500",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "国际航空发动机",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "罗尔斯·罗伊斯 AE 3007\n\n国际航空发动机V2500"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "EJ200",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Eurojet",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "军用涡轮风扇发动机\nEurojet EJ200"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "Gem",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "涡轮轴发动机\n罗尔斯·罗伊斯 Gem"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "TP400-D6",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Europrop",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "涡轮螺旋桨发动机\nEuroprop TP400-D6"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "罗尔斯·罗伊斯控股",
+    "item": {
+      "head_name": "AE 2100",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "Rolls-Royce",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "Europrop TP400-D6\n罗尔斯·罗伊斯AE 2100"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GE90",
+    "item": {
+      "head_name": "GE90",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "通用电气航空",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "通用电气GE90（英语：General Electric GE90）是由通用电气公司旗下的通用电气航空所制造的高涵道比涡扇发动机系列。"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GE90",
+    "item": {
+      "head_name": "Trent 800",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "劳斯莱斯",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "其他的选项还包括劳斯莱斯的Trent 800或普惠的PW4000"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "通用電氣GE90",
+    "item": {
+      "head_name": "PW4000",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "普惠",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "其他的选项还包括劳斯莱斯的Trent 800或普惠的PW4000"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  },
+  {
+    "article_title": "CFM國際 LEAP",
+    "item": {
+      "head_name": "CFM International LEAP",
+      "head_label": "Engine",
+      "rel_type": "MANUFACTURED_BY",
+      "tail_name": "CFM International",
+      "tail_label": "Manufacturer",
+      "evidence_quote": "此一型发动机目前正由美法合资的CFM国际所研发"
+    },
+    "reason": "MANUFACTURED_BY requires Aircraft -> Manufacturer"
+  }
+]

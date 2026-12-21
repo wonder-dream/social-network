@@ -1,0 +1,51 @@
+﻿pair_id,label,left_id,left_name,right_id,right_name,stage,score,predicted_merge,decision,reason
+1,Airline,airline:联合航空,联合航空,airline:UA,United Airlines,alias,100,1,merged,alias
+11,Airline,airline:西北航空,西北航空,airline:北欧航空,北欧航空,rapidfuzz,75.0,0,below_threshold,below_threshold
+14,Aircraft,aircraft:波音767_300er,波音767-300ER,aircraft:762,Boeing 767-200,variant,75.0,0,rejected_variant,rejected_variant
+18,Aircraft,aircraft:波音767_300er,波音767-300ER,aircraft:733,Boeing 737-300,rapidfuzz,75.0,0,rejected_variant,rejected_variant
+26,Aircraft,aircraft:波音777_300er,波音777-300ER,aircraft:77W,Boeing 777-300ER,alias,100,1,merged,alias
+48,Manufacturer,manufacturer:boeing,Boeing,manufacturer:boeing,Boeing,alias,100,1,merged,alias
+50,Airport,airport:伦敦希思罗机场,伦敦希思罗机场,airport:LHR,London Heathrow Airport,alias,100,1,merged,alias
+52,Airport,airport:墨西哥城国际机场,墨西哥城国际机场,airport:KIX,Kansai International Airport,rapidfuzz,71.4286,0,below_threshold,below_threshold
+54,Airport,airport:CDG,巴黎夏尔·戴高乐机场,airport:CDG,Charles de Gaulle International Airport,code,100,1,merged,code
+62,City,city:伦敦,伦敦,city:london_united_kingdom,London,alias,100,1,merged,alias
+73,Alliance,alliance:skyteam,SkyTeam,alliance:skyteam,SkyTeam,alias,100,1,merged,alias
+93,Airport,airport:PKX,北京大兴国际机场,airport:AKL,Auckland International Airport,rapidfuzz,72.1311,0,code_conflict,code_conflict
+156,City,city:伦敦_英国,伦敦,city:london_united_kingdom,London,alias,100,0,country_conflict,country_conflict
+186,Airline,airline:CA,中国国际航空,airline:CA,Air China,code,100,1,merged,code
+194,City,city:北京市_中国,北京市,city:beijing_china,Beijing,rapidfuzz,80.0,0,country_conflict,country_conflict
+369,Airline,airline:大新华航空,大新华航空,airline:中国新华航空,中国新华航空,rapidfuzz,88.8889,1,merged,rapidfuzz
+528,Aircraft,aircraft:空中客车a350_900,空中客车A350-900,aircraft:a350_900xwb,A350-900XWB,alias,100,0,rejected_variant,rejected_variant
+597,Engine,engine:leap_1a32,LEAP-1A32,engine:leap_1a,LEAP-1A,variant,85.7143,0,rejected_variant,rejected_variant
+602,City,city:深圳市,深圳市,city:shenzhen_china,Shenzhen,rapidfuzz,80.0,0,below_threshold,below_threshold
+893,Aircraft,aircraft:洛克希德l_1049g超级星座式,洛克希德L-1049G超级星座式,aircraft:洛克希德l_1049超级星座式,洛克希德L-1049超级星座式,rapidfuzz,96.5517,1,merged,rapidfuzz
+969,Aircraft,aircraft:波音737_800,波音737-800,aircraft:738,Boeing 737-800,alias,100,0,needs_review_tie,needs_review_tie
+1032,City,city:东京,东京,city:tokyo_japan,Tokyo,alias,100,0,needs_review_tie,needs_review_tie
+1201,Aircraft,aircraft:77W,波音777-300ER,aircraft:772,Boeing 777-200,variant,75.0,0,code_conflict,code_conflict
+1205,Aircraft,aircraft:77W,波音777-300ER,aircraft:77W,Boeing 777-300ER,code,100,1,merged,code
+1309,Engine,engine:ge90,GE90,engine:ge90,GE90,alias,100,1,merged,alias
+1814,Aircraft,aircraft:福克f28,福克F28,aircraft:福克f27,福克F27,rapidfuzz,80.0,0,below_threshold,below_threshold
+2998,Aircraft,aircraft:acj321neo,ACJ321neo,aircraft:a320neo,A320neo,rapidfuzz,88.8889,0,needs_review_tie,needs_review_tie
+3738,Engine,engine:genx,GEnx,engine:genx_1b,GEnx-1B,alias,100,0,rejected_variant,rejected_variant
+4261,Engine,engine:gem,Gem,engine:viper,Viper,rapidfuzz,70.0,0,below_threshold,below_threshold
+6097,Manufacturer,manufacturer:三菱重工业,三菱重工业,manufacturer:三菱重工,三菱重工,rapidfuzz,88.8889,1,merged,rapidfuzz
+6223,Manufacturer,manufacturer:斯奈克玛公司,斯奈克玛公司,manufacturer:斯奈克玛,斯奈克玛,rapidfuzz,80.0,0,below_threshold,below_threshold
+6318,Airport,airport:CAN,广州白云国际机场,airport:白云机场,白云机场,alias,100,0,lower_priority,lower_priority
+6321,Airport,airport:旧广州白云机场,旧广州白云机场,airport:CAN,Guangzhou Baiyun International Airport,rapidfuzz,92.3077,0,needs_review_tie,needs_review_tie
+6322,Airport,airport:旧广州白云机场,旧广州白云机场,airport:白云机场,白云机场,rapidfuzz,88.8889,0,lower_priority,lower_priority
+2,Airline,airline:汉莎航空,汉莎航空,airline:LH,Lufthansa,alias,100,1,merged,alias
+80,Airline,airline:罗马尼亚航空,罗马尼亚航空,airline:肯尼亚航空,肯尼亚航空,rapidfuzz,72.7273,0,below_threshold,below_threshold
+15,Aircraft,aircraft:波音767_300er,波音767-300ER,aircraft:763,Boeing 767-300,variant,87.5,0,rejected_variant,rejected_variant
+19,Aircraft,aircraft:波音767_300er,波音767-300ER,aircraft:753,Boeing 757-300,rapidfuzz,75.0,0,rejected_variant,rejected_variant
+36,Aircraft,aircraft:空中客车a330_300,空中客车A330-300,aircraft:333,Airbus A330-300,alias,100,1,merged,alias
+49,Manufacturer,manufacturer:airbus,Airbus,manufacturer:airbus,Airbus,alias,100,1,merged,alias
+51,Airport,airport:北京首都国际机场,北京首都国际机场,airport:PEK,Beijing Capital International Airport,alias,100,1,merged,alias
+157,Airport,airport:马德里机场,马德里机场,airport:MAD,Adolfo Suárez Madrid–Barajas Airport,rapidfuzz,71.4286,0,below_threshold,below_threshold
+57,Airport,airport:ICN,仁川国际机场,airport:ICN,Incheon International Airport,code,100,1,merged,code
+63,City,city:北京,北京,city:beijing_china,Beijing,alias,100,1,merged,alias
+74,Alliance,alliance:star_alliance,Star Alliance,alliance:star_alliance,Star Alliance,alias,100,1,merged,alias
+94,Airport,airport:PKX,北京大兴国际机场,airport:CAN,Guangzhou Baiyun International Airport,rapidfuzz,73.5294,0,code_conflict,code_conflict
+158,City,city:马德里_西班牙,马德里,city:madrid_spain,Madrid,alias,100,0,country_conflict,country_conflict
+562,Airline,airline:MF,Xiamen Air,airline:MF,Xiamen Airlines,code,100,1,merged,code
+6307,City,city:上海市_中国,上海市,city:shanghai_china,Shanghai,rapidfuzz,80.0,0,country_conflict,country_conflict
+1857,Airline,airline:美国西南航空公司,美国西南航空公司,airline:中国西南航空公司,中国西南航空公司,rapidfuzz,87.5,1,merged,rapidfuzz

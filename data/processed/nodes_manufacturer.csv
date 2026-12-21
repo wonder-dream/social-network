@@ -1,0 +1,36 @@
+﻿id,label,name,name_zh,aliases,sources,country
+manufacturer:airbus,Manufacturer,Airbus,空中客车,"[""Airbus"", ""空中客车"", ""空中客车集团"", ""空客"", ""欧洲空中客车公司"", ""空中客车公司""]","[""openflights:planes.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:國泰航空@rev:96175847"", ""zhwiki:廈門航空@rev:96141469"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:空中客车A350@rev:96086030"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:空中客车A320neo系列@rev:96110853"", ""zhwiki:巴西航空工業E系列@rev:94498818"", ""zhwiki:CFM國際 LEAP@rev:93438018"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",
+manufacturer:boeing,Manufacturer,Boeing,波音,"[""Boeing"", ""波音"", ""波音公司"", ""波音民用飞机集团"", ""Boeing Commercial Airplanes""]","[""openflights:planes.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:國泰航空@rev:96175847"", ""zhwiki:廈門航空@rev:96141469"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:波音787@rev:94713778"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:波音747@rev:95945180"", ""zhwiki:波音737@rev:96132796"", ""zhwiki:空中客车A350@rev:96086030"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",美国
+manufacturer:bombardier,Manufacturer,Bombardier,庞巴迪,"[""Bombardier"", ""庞巴迪宇航"", ""Bombardier Aerospace"", ""庞巴迪宇航公司"", ""庞巴迪""]","[""openflights:planes.dat@2e38b7b6"", ""zhwiki:龐巴迪CRJ@rev:93149338"", ""zhwiki:巴西航空工業E系列@rev:94498818""]",加拿大
+manufacturer:embraer,Manufacturer,Embraer,巴西航空工业,"[""Embraer"", ""巴西航空工业公司"", ""巴西航空工业""]","[""openflights:planes.dat@2e38b7b6"", ""zhwiki:巴西航空工業E系列@rev:94498818"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",
+manufacturer:fokker,Manufacturer,Fokker,,[],"[""openflights:planes.dat@2e38b7b6""]",
+manufacturer:mcdonnell_douglas,Manufacturer,McDonnell Douglas,,[],"[""openflights:planes.dat@2e38b7b6""]",
+manufacturer:comac,Manufacturer,COMAC,中国商飞,"[""中国商飞"", ""中国商用飞机有限责任公司"", ""COMAC"", ""中国商飞公司""]","[""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中國商飛C919@rev:96112274"", ""zhwiki:中國商飛C909@rev:95565847"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",中国
+manufacturer:cfm_international,Manufacturer,CFM International,CFM国际,"[""CFM国际"", ""CFM International"", ""CFM公司"", ""CFM国际公司""]","[""zhwiki:廈門航空@rev:96141469"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:空中客车A320neo系列@rev:96110853"", ""zhwiki:中國商飛C919@rev:96112274"", ""zhwiki:CFM國際 LEAP@rev:93438018"", ""zhwiki:CFM56@rev:93528272""]",
+manufacturer:西飞,Manufacturer,西飞,西飞,"[""西飞""]","[""zhwiki:四川航空@rev:95186488""]",
+manufacturer:麦道,Manufacturer,麦道,麦道,"[""麦道""]","[""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:全日本空輸@rev:94963570""]",
+manufacturer:洛克希德,Manufacturer,洛克希德,洛克希德,"[""洛克希德""]","[""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:空中客车A330@rev:96109817""]",
+manufacturer:康维尔,Manufacturer,康维尔,康维尔,"[""康维尔""]","[""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:全日本空輸@rev:94963570""]",
+manufacturer:ge_aerospace,Manufacturer,GE Aerospace,通用电气航空,"[""通用电气"", ""GE Aerospace"", ""通用电气航空"", ""GE"", ""General Electric"", ""通用电气公司"", ""美国通用电气""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:波音787@rev:94713778"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:波音747@rev:95945180"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:中國商飛C909@rev:95565847"", ""zhwiki:龐巴迪CRJ@rev:93149338"", ""zhwiki:巴西航空工業E系列@rev:94498818"", ""zhwiki:通用電氣GEnx@rev:92344606"", ""zhwiki:通用電氣GE90@rev:91791829"", ""zhwiki:CFM56@rev:93528272""]",美国
+manufacturer:rolls_royce,Manufacturer,Rolls-Royce,罗尔斯·罗伊斯,"[""罗尔斯·罗伊斯"", ""劳斯莱斯"", ""劳斯莱斯控股有限公司"", ""Rolls-Royce"", ""罗尔斯罗伊斯"", ""RR"", ""罗尔斯·罗伊斯控股有限公司"", ""Rolls-Royce Holdings plc""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:波音787@rev:94713778"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:波音747@rev:95945180"", ""zhwiki:空中客车A350@rev:96086030"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:通用電氣GEnx@rev:92344606"", ""zhwiki:罗尔斯·罗伊斯控股@rev:95183582"", ""zhwiki:通用電氣GE90@rev:91791829""]",英国
+manufacturer:道格拉斯,Manufacturer,道格拉斯,道格拉斯,"[""道格拉斯""]","[""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:空中客车A320系列@rev:96122731""]",
+manufacturer:维克斯,Manufacturer,维克斯,维克斯,"[""维克斯""]","[""zhwiki:全日本空輸@rev:94963570""]",
+manufacturer:福克,Manufacturer,福克,福克,"[""福克""]","[""zhwiki:全日本空輸@rev:94963570""]",
+manufacturer:洛歇,Manufacturer,洛歇,洛歇,"[""洛歇""]","[""zhwiki:全日本空輸@rev:94963570""]",
+manufacturer:pratt_whitney,Manufacturer,Pratt & Whitney,普惠,"[""普惠"", ""PW"", ""Pratt & Whitney"", ""普惠公司""]","[""zhwiki:波音777@rev:96078490"", ""zhwiki:波音747@rev:95945180"", ""zhwiki:波音737@rev:96132796"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:空中客车A320neo系列@rev:96110853"", ""zhwiki:通用電氣GEnx@rev:92344606"", ""zhwiki:通用電氣GE90@rev:91791829"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",美国
+manufacturer:麦克唐纳_道格拉斯,Manufacturer,麦克唐纳-道格拉斯,麦克唐纳-道格拉斯,"[""麦克唐纳·道格拉斯"", ""麦克唐纳-道格拉斯""]","[""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:中國商飛C909@rev:95565847""]",
+manufacturer:安托诺夫设计局,Manufacturer,安托诺夫设计局,安托诺夫设计局,"[""安托诺夫设计局""]","[""zhwiki:空中客车A380@rev:95483297""]",
+manufacturer:engine_alliance,Manufacturer,Engine Alliance,发动机联盟,"[""Engine Alliance"", ""发动机联盟""]","[""zhwiki:空中客车A380@rev:95483297""]",
+manufacturer:空客国防暨航天公司,Manufacturer,空客国防暨航天公司,空客国防暨航天公司,"[""空客国防暨航天公司""]","[""zhwiki:空中客车A320neo系列@rev:96110853""]",
+manufacturer:breguet_aviation,Manufacturer,Breguet Aviation,布雷盖公司,"[""Breguet Aviation""]","[""zhwiki:空中客车A320neo系列@rev:96110853""]",
+manufacturer:中航商用飞机有限公司,Manufacturer,中航商用飞机有限公司,中航商用飞机有限公司,[],"[""zhwiki:中國商飛C909@rev:95565847""]",中国
+manufacturer:三菱重工,Manufacturer,三菱重工,三菱重工,"[""Mitsubishi Heavy Industries"", ""三菱重工业""]","[""zhwiki:龐巴迪CRJ@rev:93149338"", ""zhwiki:普惠PW1000G发动机@rev:95866440""]",日本
+manufacturer:mhirj_aviation_group,Manufacturer,MHIRJ Aviation Group,MHIRJ Aviation Group,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",
+manufacturer:霍尼韦尔,Manufacturer,霍尼韦尔,霍尼韦尔,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",美国
+manufacturer:斯奈克玛,Manufacturer,斯奈克玛,斯奈克玛,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",
+manufacturer:eurojet,Manufacturer,Eurojet,,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",
+manufacturer:europrop,Manufacturer,Europrop,,[],"[""zhwiki:罗尔斯·罗伊斯控股@rev:95183582""]",
+manufacturer:mtu航空发动机公司,Manufacturer,MTU航空发动机公司,MTU航空发动机公司,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",德国
+manufacturer:iae,Manufacturer,IAE,国际航空发动机,"[""国际航空发动机""]","[""zhwiki:普惠PW1000G发动机@rev:95866440""]",
+manufacturer:伊尔库特,Manufacturer,伊尔库特,伊尔库特,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",
+manufacturer:斯奈克玛公司,Manufacturer,斯奈克玛公司,斯奈克玛公司,[],"[""zhwiki:CFM56@rev:93528272""]",法国

@@ -1,0 +1,4 @@
+﻿id,label,name,name_zh,aliases,sources,founded_year,headquarters
+alliance:star_alliance,Alliance,Star Alliance,星空联盟,"[""星空联盟"", ""Star Alliance""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:深圳航空@rev:95734236"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:聯合航空@rev:96033628"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:法兰克福机场@rev:96122397""]",1997,
+alliance:skyteam,Alliance,SkyTeam,天合联盟,"[""天合联盟"", ""SkyTeam""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:四川航空@rev:95186488""]",2000,
+alliance:oneworld,Alliance,Oneworld,寰宇一家,"[""寰宇一家"", ""Oneworld"", ""寰宇一家航空联盟""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:國泰航空@rev:96175847""]",1999,

@@ -1,0 +1,162 @@
+﻿id,label,name,name_zh,aliases,sources,iata,icao,country,active
+airline:3U,Airline,Sichuan Airlines,四川航空,"[""四川航空"", ""川航"", ""四川航空公司"", ""四川省航空公司"", ""四川航空股份有限公司""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:四川航空@rev:95186488""]",3U,CSC,China,True
+airline:AA,Airline,American Airlines,美国航空,"[""美国航空"", ""American Airlines""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:CFM國際 LEAP@rev:93438018"", ""zhwiki:法兰克福机场@rev:96122397""]",AA,AAL,United States,True
+airline:AC,Airline,Air Canada,加拿大航空,"[""加拿大枫叶航空"", ""加航"", ""加拿大航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:龐巴迪CRJ@rev:93149338""]",AC,ACA,Canada,True
+airline:AF,Airline,Air France,法国航空,"[""法国航空"", ""法航""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A320系列@rev:96122731""]",AF,AFR,France,True
+airline:BA,Airline,British Airways,英国航空,"[""英国航空"", ""British Airways""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:通用電氣GE90@rev:91791829""]",BA,BAW,United Kingdom,True
+airline:BR,Airline,EVA Air,长荣航空,"[""长荣航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559""]",BR,EVA,Taiwan,True
+airline:CA,Airline,Air China,中国国际航空,"[""中国国际航空"", ""国航"", ""Air China"", ""中国国际航空公司""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:深圳航空@rev:95734236"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:中國商飛C919@rev:96112274"", ""zhwiki:北京首都国际机场@rev:96122510"", ""zhwiki:上海浦东国际机场@rev:96122515""]",CA,CCA,China,True
+airline:CX,Airline,Cathay Pacific,国泰航空,"[""国泰航空"", ""Cathay Pacific""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:國泰航空@rev:96175847"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:香港國際機場@rev:96162353""]",CX,CPA,Hong Kong SAR of China,True
+airline:CZ,Airline,China Southern Airlines,中国南方航空,"[""中国南方航空"", ""南航"", ""China Southern Airlines"", ""中国南方航空公司""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:廈門航空@rev:96141469"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:广州白云国际机场@rev:96122518""]",CZ,CSN,China,True
+airline:DL,Airline,Delta Air Lines,达美航空,"[""达美航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:空中客车A330@rev:96109817"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:龐巴迪CRJ@rev:93149338""]",DL,DAL,United States,True
+airline:EK,Airline,Emirates,阿联酋航空,"[""Emirates Airlines"", ""阿联酋航空"", ""Emirates""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:法兰克福机场@rev:96122397""]",EK,UAE,United Arab Emirates,True
+airline:FM,Airline,Shanghai Airlines,上海航空,"[""上海航空"", ""上海航""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:上海浦东国际机场@rev:96122515""]",FM,CSH,China,True
+airline:HU,Airline,Hainan Airlines,海南航空,"[""海南航空"", ""海航"", ""海南省航空公司"", ""海南航空股份有限公司"", ""海南航空控股股份有限公司"", ""Hainan Airlines""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:广州白云国际机场@rev:96122518""]",HU,CHH,China,True
+airline:JL,Airline,Japan Airlines,日本航空,"[""JAL Japan Airlines"", ""日本航空"", ""日航"", ""Japan Airlines"", ""Nihon Kōkū""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:全日本空輸@rev:94963570""]",JL,JAL,Japan,True
+airline:KE,Airline,Korean Air,大韩航空,"[""大韩航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521""]",KE,KAL,Republic of Korea,True
+airline:KL,Airline,KLM Royal Dutch Airlines,荷兰皇家航空,"[""荷兰皇家航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:四川航空@rev:95186488""]",KL,KLM,Netherlands,True
+airline:LH,Airline,Lufthansa,德国汉莎航空,"[""汉莎航空"", ""汉莎"", ""德航"", ""Lufthansa"", ""Deutsche Lufthansa"", ""德国汉莎航空"", ""德国汉莎航空公司""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:波音737@rev:96132796"", ""zhwiki:空中客车A350@rev:96086030"", ""zhwiki:空中客车A320系列@rev:96122731"", ""zhwiki:上海浦东国际机场@rev:96122515"", ""zhwiki:法兰克福机场@rev:96122397""]",LH,DLH,Germany,True
+airline:LX,Airline,Swiss International Air Lines,瑞士国际航空,"[""Swiss Airlines"", ""瑞士国际航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:汉莎航空@rev:96154778""]",LX,SWR,Switzerland,True
+airline:MF,Airline,Xiamen Airlines,厦门航空,"[""厦门航空"", ""厦航"", ""白鹭"", ""XIAMENAIR"", ""Xiamen Air""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:廈門航空@rev:96141469"", ""zhwiki:四川航空@rev:95186488""]",MF,CXA,China,True
+airline:MU,Airline,China Eastern Airlines,中国东方航空,"[""中国东方航空"", ""东航"", ""中国东航"", ""China Eastern"", ""中国东方航空公司"", ""China Eastern Airlines""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:中国东方航空@rev:96173501"", ""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:海南航空@rev:96179648"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:龐巴迪CRJ@rev:93149338"", ""zhwiki:CFM國際 LEAP@rev:93438018"", ""zhwiki:上海浦东国际机场@rev:96122515""]",MU,CES,China,True
+airline:NH,Airline,All Nippon Airways,全日空,"[""ANA All Nippon Airways"", ""全日空"", ""ANA"", ""All Nippon Airways"", ""全日本空输""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:全日本空輸@rev:94963570"", ""zhwiki:波音787@rev:94713778"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:上海浦东国际机场@rev:96122515""]",NH,ANA,Japan,True
+airline:OZ,Airline,Asiana Airlines,韩亚航空,"[""韩亚航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559""]",OZ,AAR,Republic of Korea,True
+airline:QF,Airline,Qantas,澳洲航空,"[""Qantas Airways"", ""澳洲航空"", ""Qantas"", ""澳大利亚航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:空中客车A380@rev:95483297""]",QF,QFA,Australia,True
+airline:QR,Airline,Qatar Airways,卡塔尔航空,"[""卡塔尔航空"", ""Qatar Airways""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:波音777@rev:96078490"", ""zhwiki:空中客车A350@rev:96086030""]",QR,QTR,Qatar,True
+airline:SQ,Airline,Singapore Airlines,新加坡航空,"[""新加坡航空"", ""新航"", ""Singapore Airlines""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:空中客车A350@rev:96086030"", ""zhwiki:空中客车A380@rev:95483297"", ""zhwiki:新加坡樟宜机场@rev:96151328""]",SQ,SIA,Singapore,True
+airline:TG,Airline,Thai Airways International,泰国国际航空,"[""泰航"", ""泰国国际航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778""]",TG,THA,Thailand,True
+airline:TK,Airline,Turkish Airlines,土耳其航空,"[""土耳其航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:上海浦东国际机场@rev:96122515""]",TK,THY,Turkey,True
+airline:UA,Airline,United Airlines,美国联合航空,"[""联合航空"", ""联合"", ""联航"", ""United"", ""美联航"", ""United Airlines""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:聯合航空@rev:96033628"", ""zhwiki:波音747@rev:95945180"", ""zhwiki:波音737@rev:96132796""]",UA,UAL,United States,True
+airline:VN,Airline,Vietnam Airlines,越南航空,"[""越南航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:天合聯盟@rev:96124521""]",VN,HVN,Vietnam,True
+airline:ZH,Airline,Shenzhen Airlines,深圳航空,"[""深航"", ""Shenzhen Airlines"", ""深圳航空""]","[""openflights:airlines.dat@2e38b7b6"", ""zhwiki:深圳航空@rev:95734236"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:广州白云国际机场@rev:96122518""]",ZH,CSZ,China,True
+airline:北欧航空,Airline,北欧航空,北欧航空,"[""北欧航空""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778""]",,,,True
+airline:新西兰航空,Airline,新西兰航空,新西兰航空,"[""新西兰航空""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:波音787@rev:94713778"", ""zhwiki:上海浦东国际机场@rev:96122515""]",,,,True
+airline:西北航空,Airline,西北航空,西北航空,"[""西北航空""]","[""zhwiki:星空聯盟@rev:96130559"", ""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:龐巴迪CRJ@rev:93149338"", ""zhwiki:上海浦东国际机场@rev:96122515""]",,,,True
+airline:布鲁塞尔航空,Airline,布鲁塞尔航空,布鲁塞尔航空,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:巴西天马航空,Airline,巴西天马航空,巴西天马航空,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:葡萄牙航空,Airline,葡萄牙航空,葡萄牙航空,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:全美航空,Airline,全美航空,全美航空,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:克罗地亚航空公司,Airline,克罗地亚航空公司,克罗地亚航空公司,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:埃塞俄比亚航空公司,Airline,埃塞俄比亚航空公司,埃塞俄比亚航空公司,[],"[""zhwiki:星空聯盟@rev:96130559""]",,,,True
+airline:墨西哥国际航空,Airline,墨西哥国际航空,墨西哥国际航空,"[""墨西哥国际航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:欧罗巴航空,Airline,欧罗巴航空,欧罗巴航空,"[""欧罗巴航空"", ""Air Europa""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:空中客车A350@rev:96086030""]",,,西班牙,True
+airline:肯尼亚航空,Airline,肯尼亚航空,肯尼亚航空,"[""肯尼亚航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:罗马尼亚航空,Airline,罗马尼亚航空,罗马尼亚航空,"[""罗马尼亚航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:中华航空,Airline,中华航空,中华航空,"[""China Airlines"", ""中华航空""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:空中客车A350@rev:96086030""]",,,,True
+airline:沙特阿拉伯航空,Airline,沙特阿拉伯航空,沙特阿拉伯航空,"[""沙特阿拉伯航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:中东航空,Airline,中东航空,中东航空,"[""中东航空""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:空中客车A320系列@rev:96122731""]",,,,True
+airline:阿根廷航空,Airline,阿根廷航空,阿根廷航空,"[""阿根廷航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:嘉鲁达印尼航空,Airline,嘉鲁达印尼航空,嘉鲁达印尼航空,"[""嘉鲁达印尼航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:英国维珍大西洋航空,Airline,英国维珍大西洋航空,英国维珍大西洋航空,"[""英国维珍大西洋航空""]","[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:俄罗斯航空,Airline,俄罗斯航空,俄罗斯航空,[],"[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:捷克航空,Airline,捷克航空,捷克航空,[],"[""zhwiki:天合聯盟@rev:96124521""]",,,,True
+airline:ita航空,Airline,ITA航空,ITA航空,"[""ITA航空""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:汉莎航空@rev:96154778""]",,,,True
+airline:美国大陆航空,Airline,美国大陆航空,美国大陆航空,"[""美国大陆航空"", ""Continental Airlines"", ""大陆航空""]","[""zhwiki:天合聯盟@rev:96124521"", ""zhwiki:聯合航空@rev:96033628""]",,,美国,True
+airline:阿拉斯加航空,Airline,阿拉斯加航空,阿拉斯加航空,"[""阿拉斯加航空""]","[""zhwiki:寰宇一家@rev:95939172"", ""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:马来西亚航空,Airline,马来西亚航空,马来西亚航空,"[""马来西亚航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:芬兰航空,Airline,芬兰航空,芬兰航空,"[""芬兰航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:西班牙国家航空,Airline,西班牙国家航空,西班牙国家航空,"[""西班牙国家航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:摩洛哥皇家航空,Airline,摩洛哥皇家航空,摩洛哥皇家航空,"[""摩洛哥皇家航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:皇家约旦航空,Airline,皇家约旦航空,皇家约旦航空,"[""约旦皇家航空"", ""皇家约旦航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:斯里兰卡航空,Airline,斯里兰卡航空,斯里兰卡航空,"[""斯里兰卡航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:斐济航空,Airline,斐济航空,斐济航空,"[""斐济航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:阿曼航空,Airline,阿曼航空,阿曼航空,"[""阿曼航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:夏威夷航空,Airline,夏威夷航空,夏威夷航空,"[""夏威夷航空""]","[""zhwiki:寰宇一家@rev:95939172""]",,,,True
+airline:北京航空,Airline,北京航空,北京航空,[],"[""zhwiki:中国国际航空@rev:96173638""]",,,中国,True
+airline:中国西南航空公司,Airline,中国西南航空公司,中国西南航空公司,"[""Southwest Airlines"", ""美国西南航空公司"", ""西南航空公司""]","[""zhwiki:中国国际航空@rev:96173638"", ""zhwiki:波音737@rev:96132796"", ""zhwiki:CFM國際 LEAP@rev:93438018""]",,,中国,True
+airline:中国人民航空公司,Airline,中国人民航空公司,中国人民航空公司,[],"[""zhwiki:中国国际航空@rev:96173638""]",,,中国,True
+airline:重庆航空,Airline,重庆航空,重庆航空,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:汕头航空,Airline,汕头航空,汕头航空,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:珠海航空,Airline,珠海航空,珠海航空,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:贵州航空,Airline,贵州航空,贵州航空,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:南航河南航空,Airline,南航河南航空,南航河南航空,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:山东航空,Airline,山东航空,山东航空,"[""山东航空""]","[""zhwiki:中国南方航空@rev:96173798"", ""zhwiki:四川航空@rev:95186488""]",,,,True
+airline:中国南方航空货运,Airline,中国南方航空货运,中国南方航空货运,"[""中国南方航空货运""]","[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:珠海直升机分公司,Airline,珠海直升机分公司,珠海直升机分公司,[],"[""zhwiki:中国南方航空@rev:96173798""]",,,,True
+airline:中国新华航空,Airline,中国新华航空,中国新华航空,"[""新华航空"", ""大新华航空"", ""中国新华航空""]","[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:山西航空,Airline,山西航空,山西航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:长安航空,Airline,长安航空,长安航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:天津航空,Airline,天津航空,天津航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:中国西部航空,Airline,中国西部航空,中国西部航空,"[""西部航空""]","[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:扬子江快运,Airline,扬子江快运,扬子江快运,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:乌鲁木齐航空,Airline,乌鲁木齐航空,乌鲁木齐航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:上海航空公司,Airline,上海航空公司,上海航空公司,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:厦门航空公司,Airline,厦门航空公司,厦门航空公司,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:港联航空,Airline,港联航空,港联航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:中富航空,Airline,中富航空,中富航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:俄罗斯罗西亚航空,Airline,俄罗斯罗西亚航空,俄罗斯罗西亚航空,[],"[""zhwiki:海南航空@rev:96179648""]",,,,True
+airline:吉祥航空,Airline,吉祥航空,吉祥航空,"[""吉祥航空"", ""吉祥航""]","[""zhwiki:海南航空@rev:96179648"", ""zhwiki:四川航空@rev:95186488"", ""zhwiki:上海浦东国际机场@rev:96122515""]",,,,True
+airline:香港快运航空,Airline,香港快运航空,香港快运航空,"[""香港快运航空""]","[""zhwiki:國泰航空@rev:96175847"", ""zhwiki:普惠PW1000G发动机@rev:95866440"", ""zhwiki:香港國際機場@rev:96162353""]",,,,True
+airline:香港华民航空,Airline,香港华民航空,香港华民航空,"[""香港华民航空""]","[""zhwiki:國泰航空@rev:96175847"", ""zhwiki:香港國際機場@rev:96162353""]",,,,True
+airline:国泰港龙航空,Airline,国泰港龙航空,国泰港龙航空,[],"[""zhwiki:國泰航空@rev:96175847""]",,,,True
+airline:江西航空,Airline,江西航空,江西航空,[],"[""zhwiki:廈門航空@rev:96141469""]",,,,True
+airline:河北航空,Airline,河北航空,河北航空,"[""河北航空""]","[""zhwiki:廈門航空@rev:96141469"", ""zhwiki:四川航空@rev:95186488""]",,,,True
+airline:成都航空,Airline,成都航空,成都航空,"[""成都航空""]","[""zhwiki:四川航空@rev:95186488"", ""zhwiki:中國商飛C909@rev:95565847""]",,,,True
+airline:华夏航空,Airline,华夏航空,华夏航空,"[""华夏航空""]","[""zhwiki:四川航空@rev:95186488"", ""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:昆明航空,Airline,昆明航空,昆明航空,[],"[""zhwiki:四川航空@rev:95186488""]",,,,True
+airline:西藏航空,Airline,西藏航空,西藏航空,[],"[""zhwiki:四川航空@rev:95186488""]",,,,True
+airline:瑞士航空,Airline,瑞士航空,瑞士航空,"[""瑞士航空""]","[""zhwiki:汉莎航空@rev:96154778"", ""zhwiki:法兰克福机场@rev:96122397""]",,,,True
+airline:波罗的海航空,Airline,波罗的海航空,波罗的海航空,[],"[""zhwiki:汉莎航空@rev:96154778""]",,,,True
+airline:tap葡萄牙航空,Airline,TAP葡萄牙航空,TAP葡萄牙航空,[],"[""zhwiki:汉莎航空@rev:96154778""]",,,,True
+airline:东德国际航空,Airline,东德国际航空,东德国际航空,"[""Interflug""]","[""zhwiki:汉莎航空@rev:96154778""]",,,,True
+airline:china_united_airlines,Airline,China United Airlines,中国联合航空,[],"[""zhwiki:聯合航空@rev:96033628""]",,,,True
+airline:酷航,Airline,酷航,酷航,"[""酷航""]","[""zhwiki:新加坡航空@rev:95752155"", ""zhwiki:新加坡樟宜机场@rev:96151328""]",,,,True
+airline:胜安航空,Airline,胜安航空,胜安航空,[],"[""zhwiki:新加坡航空@rev:95752155""]",,,,True
+airline:日本直升机运输,Airline,日本直升机运输,日本直升机运输,"[""Nippon Helicopter"", ""日ペリ"", ""日ペリ航空""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:极东航空,Airline,极东航空,极东航空,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:藤田航空,Airline,藤田航空,藤田航空,"[""Fujita Airlines""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:air_next,Airline,Air Next,Air Next,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:中部航空,Airline,中部航空,中部航空,"[""中日本航空服务"", ""Nakanihon Airline Service"", ""NAS""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:日本航空网络,Airline,日本航空网络,日本航空网络,"[""ANN""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:ana_wings,Airline,ANA Wings,ANA Wings,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:日本货物航空,Airline,日本货物航空,日本货物航空,"[""NCA""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:乐桃航空,Airline,乐桃航空,乐桃航空,"[""Peach Aviation"", ""乐桃航空""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:亚洲航空,Airline,亚洲航空,亚洲航空,"[""AirAsia""]","[""zhwiki:全日本空輸@rev:94963570""]",,,马来西亚,True
+airline:亚航日本,Airline,亚航日本,亚航日本,"[""AirAsia Japan"", ""亚航日本""]","[""zhwiki:全日本空輸@rev:94963570""]",,,日本,True
+airline:香草航空,Airline,香草航空,香草航空,[],"[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:日空航空,Airline,日空航空,日空航空,"[""エアーニッポン株式会社"", ""ANK""]","[""zhwiki:全日本空輸@rev:94963570""]",,,,True
+airline:美国联合航空公司,Airline,美国联合航空公司,美国联合航空公司,"[""联合航空公司""]","[""zhwiki:波音777@rev:96078490""]",,,,True
+airline:英国航空公司,Airline,英国航空公司,英国航空公司,[],"[""zhwiki:波音777@rev:96078490""]",,,,True
+airline:马航,Airline,马航,马航,[],"[""zhwiki:波音777@rev:96078490""]",,,,True
+airline:巴基斯坦国际航空公司,Airline,巴基斯坦国际航空公司,巴基斯坦国际航空公司,[],"[""zhwiki:波音777@rev:96078490""]",,,,True
+airline:阿提哈德航空,Airline,阿提哈德航空,阿提哈德航空,[],"[""zhwiki:波音777@rev:96078490""]",,,,True
+airline:pan_am,Airline,Pan Am,泛美航空,[],"[""zhwiki:波音747@rev:95945180""]",,,,True
+airline:atlas_air,Airline,Atlas Air,亚特拉斯航空,[],"[""zhwiki:波音747@rev:95945180""]",,,,True
+airline:trans_world_airlines,Airline,Trans World Airlines,环球航空,[],"[""zhwiki:波音747@rev:95945180""]",,,,True
+airline:美国东方航空,Airline,美国东方航空,美国东方航空,[],"[""zhwiki:波音737@rev:96132796""]",,,,True
+airline:维珍航空,Airline,维珍航空,维珍航空,[],"[""zhwiki:空中客车A380@rev:95483297""]",,,,True
+airline:意大利航空,Airline,意大利航空,意大利航空,[],"[""zhwiki:空中客车A320系列@rev:96122731""]",,,,True
+airline:magnifica_air,Airline,Magnifica Air,,[],"[""zhwiki:空中客车A320neo系列@rev:96110853""]",,,美国,True
+airline:k5航空,Airline,K5航空,K5航空,[],"[""zhwiki:空中客车A320neo系列@rev:96110853""]",,,德国,True
+airline:汉莎城际航空,Airline,汉莎城际航空,汉莎城际航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:法国不列特航空,Airline,法国不列特航空,法国不列特航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:美国梅萨航空集团,Airline,美国梅萨航空集团,美国梅萨航空集团,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,美国,True
+airline:顶点航空,Airline,顶点航空,顶点航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:瑞典西方航空,Airline,瑞典西方航空,瑞典西方航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:尼泊尔太阳航空,Airline,尼泊尔太阳航空,尼泊尔太阳航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:美鹰航空,Airline,美鹰航空,美鹰航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:达美连接航空,Airline,达美连接航空,达美连接航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:加拿大快运航空,Airline,加拿大快运航空,加拿大快运航空,[],"[""zhwiki:龐巴迪CRJ@rev:93149338""]",,,,True
+airline:十字航空,Airline,十字航空,十字航空,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:波兰航空,Airline,波兰航空,波兰航空,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:河南航空,Airline,河南航空,河南航空,"[""鲲鹏航空""]","[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:lam莫桑比克航空,Airline,LAM莫桑比克航空,LAM莫桑比克航空,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:墨西哥连接航空,Airline,墨西哥连接航空,墨西哥连接航空,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:阿塞拜疆航空,Airline,阿塞拜疆航空,阿塞拜疆航空,[],"[""zhwiki:巴西航空工業E系列@rev:94498818""]",,,,True
+airline:走吧航空,Airline,走吧航空,走吧航空,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,,True
+airline:靛蓝航空,Airline,靛蓝航空,靛蓝航空,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,,True
+airline:精神航空,Airline,精神航空,精神航空,"[""美国精神航空""]","[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,,True
+airline:捷蓝航空,Airline,捷蓝航空,捷蓝航空,[],"[""zhwiki:普惠PW1000G发动机@rev:95866440""]",,,,True
+airline:英伦航空,Airline,英伦航空,英伦航空,[],"[""zhwiki:CFM56@rev:93528272""]",,,,True
+airline:春秋航,Airline,春秋航,春秋航,[],"[""zhwiki:上海浦东国际机场@rev:96122515""]",,,,True
+airline:联邦快递航空,Airline,联邦快递航空,联邦快递航空,"[""联邦快递航空""]","[""zhwiki:广州白云国际机场@rev:96122518""]",,,,True
+airline:九元航空,Airline,九元航空,九元航空,"[""九元航空""]","[""zhwiki:广州白云国际机场@rev:96122518""]",,,,True
+airline:龙浩航空,Airline,龙浩航空,龙浩航空,"[""龙浩航空""]","[""zhwiki:广州白云国际机场@rev:96122518""]",,,,True
+airline:香港航空,Airline,香港航空,香港航空,"[""香港航空""]","[""zhwiki:香港國際機場@rev:96162353""]",,,,True
+airline:大湾区航空,Airline,大湾区航空,大湾区航空,"[""大湾区航空""]","[""zhwiki:香港國際機場@rev:96162353""]",,,,True
+airline:香港货运航空,Airline,香港货运航空,香港货运航空,"[""香港货运航空""]","[""zhwiki:香港國際機場@rev:96162353""]",,,,True
+airline:奥地利航空,Airline,奥地利航空,奥地利航空,[],"[""zhwiki:法兰克福机场@rev:96122397""]",,,,True
+airline:阿富汗航空公司,Airline,阿富汗航空公司,阿富汗航空公司,[],"[""zhwiki:法兰克福机场@rev:96122397""]",,,,True
+airline:美国泛美航空,Airline,美国泛美航空,美国泛美航空,[],"[""zhwiki:法兰克福机场@rev:96122397""]",,,,True
+airline:新加坡航空货运,Airline,新加坡航空货运,新加坡航空货运,"[""新加坡航空货运""]","[""zhwiki:新加坡樟宜机场@rev:96151328""]",,,,True
+airline:捷星亚洲航空,Airline,捷星亚洲航空,捷星亚洲航空,"[""捷星亚洲航空""]","[""zhwiki:新加坡樟宜机场@rev:96151328""]",,,,True
